@@ -3,12 +3,12 @@
 # broker-bump workflow); the installer and `sterna update` download the named
 # upstream asset and refuse it unless its SHA-256 matches the one pinned here.
 repository = "router-for-me/CLIProxyAPI"
-version = "8.1.37"
+version = "8.1.38"
 
 [assets]
-aarch64-apple-darwin = { name = "CLIProxyAPI_8.1.37_darwin_aarch64.tar.gz", sha256 = "2b738c49af3e391e7bc6dd64148e03145fa080bd663bc97567dfc5b1aac34537" }
-x86_64-apple-darwin = { name = "CLIProxyAPI_8.1.37_darwin_amd64.tar.gz", sha256 = "559d9342e5b2956935b7c68ac6b5dab1a399d88b8356f58972a9779a301b3187" }
-x86_64-unknown-linux-gnu = { name = "CLIProxyAPI_8.1.37_linux_amd64.tar.gz", sha256 = "e63e89304a3be3a43351acc6a204b6a84b54759ce220fae53e7e99fda5548044" }
-aarch64-unknown-linux-gnu = { name = "CLIProxyAPI_8.1.37_linux_aarch64.tar.gz", sha256 = "d565cb943f420bae23ed3bbc29f9842c93c8fc105b95d52578447209f855e837" }
-x86_64-pc-windows-msvc = { name = "CLIProxyAPI_8.1.37_windows_amd64.zip", sha256 = "4519881c04fb9231c95628978e27d0c139b958289edab010d88ed4e3e168ee04" }
-aarch64-pc-windows-msvc = { name = "CLIProxyAPI_8.1.37_windows_aarch64.zip", sha256 = "0f8408023eb2af7a436d7efb7063fa8c3689f03baf68f9d1786fb0c057200136" }
+aarch64-apple-darwin = { name = "CLIProxyAPI_8.1.38_darwin_aarch64.tar.gz", sha256 = "7e32e3f66417e062242dff91dce29736133507a3f31e3767e582f4e0044da5fa" }
+x86_64-apple-darwin = { name = "CLIProxyAPI_8.1.38_darwin_amd64.tar.gz", sha256 = "adddb2930503be4761ff7bf6696e74b9c4ac60442e145e885be510ea111be2ce" }
+x86_64-unknown-linux-gnu = { name = "CLIProxyAPI_8.1.38_linux_amd64.tar.gz", sha256 = "ed473af2e2a0e6f5cc36316dc7c4a8bde63883672d45c4aa46053c8006bb993a" }
+aarch64-unknown-linux-gnu = { name = "CLIProxyAPI_8.1.38_linux_aarch64.tar.gz", sha256 = "fe4b027680946064e0ac0f7057baa16760dbf2f637e0b88d80e29e42e57059f2" }
+x86_64-pc-windows-msvc = { name = "CLIProxyAPI_8.1.38_windows_amd64.zip", sha256 = "0567b44f3f78d4b64ffbe5cd764a1a4af10e99065fedbb9f1ac5c29a3bc312a3" }
+aarch64-pc-windows-msvc = { name = "CLIProxyAPI_8.1.38_windows_aarch64.zip", sha256 = "83e52c5847803cfd06a87b484daff85c9d8b72c72854649e079101b75bdb2a4c" }
