@@ -3,12 +3,12 @@
 # broker-bump workflow); the installer and `sterna update` download the named
 # upstream asset and refuse it unless its SHA-256 matches the one pinned here.
 repository = "router-for-me/CLIProxyAPI"
-version = "8.1.41"
+version = "8.2.0"
 
 [assets]
-aarch64-apple-darwin = { name = "CLIProxyAPI_8.1.41_darwin_aarch64.tar.gz", sha256 = "983718fc1c2abf39697fa1490a657f0ae5260028c3165d6fa8a11a6cf2fcc9fb" }
-x86_64-apple-darwin = { name = "CLIProxyAPI_8.1.41_darwin_amd64.tar.gz", sha256 = "4566b19e36e6a2e0ac1d3c7dc26bd9c99ebdd006427a6c7cb1e0a4a819bf754d" }
-x86_64-unknown-linux-gnu = { name = "CLIProxyAPI_8.1.41_linux_amd64.tar.gz", sha256 = "184393a5f5496c6745be2cc8724def851edfda3e648e9ca51da33d0f6341dee1" }
-aarch64-unknown-linux-gnu = { name = "CLIProxyAPI_8.1.41_linux_aarch64.tar.gz", sha256 = "fa56acc92a2f3f921e852dbed4e3191941e41548f916ae411110862f25951432" }
-x86_64-pc-windows-msvc = { name = "CLIProxyAPI_8.1.41_windows_amd64.zip", sha256 = "d343e7db6ad692ca459605f6c85c46688a322904bae05bc75089ac0815915798" }
-aarch64-pc-windows-msvc = { name = "CLIProxyAPI_8.1.41_windows_aarch64.zip", sha256 = "fc987504c16bc4d56fa35efa732888104a2f8084bc33f19c4cb6a68f90a3e02a" }
+aarch64-apple-darwin = { name = "CLIProxyAPI_8.2.0_darwin_aarch64.tar.gz", sha256 = "d882f85dfd0c3d37c4cb25d64abe2567d2cb36d23a397c0ea1673e9b96add385" }
+x86_64-apple-darwin = { name = "CLIProxyAPI_8.2.0_darwin_amd64.tar.gz", sha256 = "b290fd1361e04eee118649d58b3125f954f431bcc9a9e0d908a9575c01674ba6" }
+x86_64-unknown-linux-gnu = { name = "CLIProxyAPI_8.2.0_linux_amd64.tar.gz", sha256 = "e8cab3bb4478fbc44ada97e7573e4490646943543eb53a21facde8c96b6ccd4a" }
+aarch64-unknown-linux-gnu = { name = "CLIProxyAPI_8.2.0_linux_aarch64.tar.gz", sha256 = "b50e4f3d5889d5762c90e5ab1e5f132475e446522f1bfa6a0a79d1a44e3a0d66" }
+x86_64-pc-windows-msvc = { name = "CLIProxyAPI_8.2.0_windows_amd64.zip", sha256 = "d4969e180cdeb1465c5b560251190d7f22911436ccca30c015da98bd1c9c98c0" }
+aarch64-pc-windows-msvc = { name = "CLIProxyAPI_8.2.0_windows_aarch64.zip", sha256 = "ac01c1979b46260c94469d32138f2436c2031b8c88780f8f7538bd93563c7e4c" }
